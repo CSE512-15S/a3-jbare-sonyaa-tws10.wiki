@@ -10,3 +10,4 @@ Important fields, their meaning and possible values:
 * **majority**: 1(dissent)/2(majority) (whether the justice voted with majority or not, [more details](http://supremecourtdatabase.org/documentation.php?var=majority))
 * **caseDisposition** 1-10: [more details] (http://supremecourtdatabase.org/documentation.php?var=caseDisposition)
 * **partyWinning** 0(no favorable disposition for petitioning party apparent)/ 1(petitioning party received a favorable disposition)/ 2(favorable disposition for petitioning party unclear) ([more details](http://supremecourtdatabase.org/documentation.php?var=partyWinning))
+* **issueArea** 1-14 ([more details](http://supremecourtdatabase.org/documentation.php?var=issueArea))
