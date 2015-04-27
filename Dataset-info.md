@@ -1,3 +1,5 @@
+Dataset contains 36 justices, 8561 cases.
+
 Important fields, their meaning and possible values:
 (beware of nulls, they can be anywhere)
 
