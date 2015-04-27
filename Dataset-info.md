@@ -11,3 +11,4 @@ Important fields, their meaning and possible values:
 * **caseDisposition** 1-10: [more details] (http://supremecourtdatabase.org/documentation.php?var=caseDisposition)
 * **partyWinning** 0(no favorable disposition for petitioning party apparent)/ 1(petitioning party received a favorable disposition)/ 2(favorable disposition for petitioning party unclear) ([more details](http://supremecourtdatabase.org/documentation.php?var=partyWinning))
 * **issueArea** 1-14 ([more details](http://supremecourtdatabase.org/documentation.php?var=issueArea))
+* **dissentDirection** 1(dissent and majority in opposite directions)/2(in the same direction) - very rarely dissent is in the same direction as majority, then we might not want to count that as dissent ([more details](http://supremecourtdatabase.org/documentation.php?var=decisionDirectionDissent))
