@@ -9,4 +9,5 @@ Important fields, their meaning and possible values:
 * **decisionDirection**: 1/2/3: conservative/liberal/unspecifiable - for the court ([more details](http://supremecourtdatabase.org/documentation.php?var=decisionDirection))
 * **vote** (opinions of individual justices, 1-8: [more details](http://supremecourtdatabase.org/documentation.php?var=vote))
 * **majority**: 1(dissent)/2(majority) (whether the justice voted with majority or not, [more details](http://supremecourtdatabase.org/documentation.php?var=majority))
-* **caseDisposition**
+* **caseDisposition** 1-10: [more details] (http://supremecourtdatabase.org/documentation.php?var=caseDisposition)
+* **partyWinning** 0(no favorable disposition for petitioning party apparent)/ 1(petitioning party received a favorable disposition)/ 2(favorable disposition for petitioning party unclear) ([more details](http://supremecourtdatabase.org/documentation.php?var=partyWinning))
