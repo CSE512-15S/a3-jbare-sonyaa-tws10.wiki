@@ -1,9 +1,8 @@
 Important fields, their meaning and possible values:
 (beware of nulls, they can be anywhere)
 
-* **caseName**
+* **caseName** and **caseId**
 * **dateDecision**
-* **caseName** 
 * **justiceName** and/or **justice** (that's the number)
 * **direction** 1(conservative)/2(liberal) - for individual justices ([more details](http://supremecourtdatabase.org/documentation.php?var=direction))
 * **decisionDirection**: 1/2/3: conservative/liberal/unspecifiable - for the court ([more details](http://supremecourtdatabase.org/documentation.php?var=decisionDirection))
