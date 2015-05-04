@@ -1,3 +1,6 @@
+## old version; see https://github.com/CSE512-15S/a3-jbare-sonyaa-tws10/blob/master/README.md instead
+
+
 Our app will enable users to study patterns in Supreme Court voting, centered on individual justices.
 
 ### Dataset
